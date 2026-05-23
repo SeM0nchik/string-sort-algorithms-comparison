@@ -1,0 +1,46 @@
+#include <iostream>
+#include <vector>
+
+#include "StringGenerator.cpp"
+#include "StringSortTester.cpp"
+
+using namespace std;
+
+int main() {
+  StringGenerator generator;
+  StringSortTester tester;
+
+  vector<int> sizes;
+
+  for (int size = 100; size <= 3000; size += 100) {
+    sizes.push_back(size);
+  }
+
+  for (int size : sizes) {
+    auto randomArr = generator.getRandomArr(size);
+    auto reverseArr = generator.getReverseSortedArr(size);
+    auto almostArr = generator.getAlmostSortedArr(size);
+    auto prefixArr = generator.getSpecialArr(size);
+
+    vector<pair<string, vector<string>>> datasets = {
+        {"Random", randomArr},
+        {"Reverse", reverseArr},
+        {"Almost Sorted", almostArr},
+        {"Common Prefix", prefixArr}};
+
+    for (const auto& [type, arr] : datasets) {
+      tester.TestQuickSort(arr, size, type);
+      tester.TestMergeSort(arr, size, type);
+      tester.TestStringQuickSort(arr, size, type);
+      tester.TestStringMergeSort(arr, size, type);
+      tester.TestMsdRadixSort(arr, size, type);
+      tester.TestMsdRadixSortWithQuickSort(arr, size, type);
+    }
+
+    cout << "done: " << size << endl;
+  }
+
+  tester.SaveToCsv("sorting_benchmark.csv");
+
+  return 0;
+}

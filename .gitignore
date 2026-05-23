@@ -1,0 +1,44 @@
+# CLion
+.idea/
+cmake-build-*/
+*.iml
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+Makefile
+*.cmake
+
+# Build output
+build/
+out/
+bin/
+*.out
+*.exe
+
+# Clang / compiler artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.d
+*.dSYM/
+*.su
+*.idb
+*.pdb
+*.clangd/
+.cache/
+compile_commands.json
+
+# Clang-tidy / clang-format
+.clang-tidy
+.clang-format
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
