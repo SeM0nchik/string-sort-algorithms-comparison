@@ -41,8 +41,10 @@ int main() {
     cout << "done: " << size << endl;
   }
 
-  std::filesystem::path csv_path =
-      std::filesystem::path(__FILE__).parent_path() / "sorting_benchmark.csv";
+  std::filesystem::path csv_path = std::filesystem::path(__FILE__)
+                                        .parent_path()
+                                        .parent_path() /
+                                    "data" / "sorting_benchmark.csv";
   tester.SaveToCsv(csv_path.string());
 
   return 0;

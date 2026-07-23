@@ -4,13 +4,13 @@
 
 ## Как устроено
 
-- [`StringGenerator`](StringGenerator.h) — генерирует тестовые наборы строк (вихрь Мерсена)
-- [`StringSortTester`](StringSortTester.h) — прогоняет каждый алгоритм 7 раз, отбрасывает min/max и усредняет, считает сравнения и время, пишет CSV
+- [`StringGenerator`](src/StringGenerator.h) — генерирует тестовые наборы строк (вихрь Мерсена)
+- [`StringSortTester`](src/StringSortTester.h) — прогоняет каждый алгоритм 7 раз, отбрасывает min/max и усредняет, считает сравнения и время, пишет CSV в `data/sorting_benchmark.csv`
 
 ## Как запустить
 
 ```bash
-g++ -O2 -std=c++17 main.cpp -o benchmark && ./benchmark
+g++ -O2 -std=c++17 src/main.cpp -o benchmark && ./benchmark
 pip install -r requirements.txt && cd graphics && python plot_builder.py
 ```
 
