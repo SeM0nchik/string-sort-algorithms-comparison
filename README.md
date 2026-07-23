@@ -18,11 +18,11 @@ pip install -r requirements.txt && cd graphics && python plot_builder.py
 
 ### Время выполнения
 
-![Время выполнения](graphics/sorting_time_plots.png)
+![Время выполнения](results/plots/sorting_time_plots.png)
 
 ### Количество сравнений
 
-![Количество сравнений](graphics/sorting_comparisons_plots.png)
+![Количество сравнений](results/plots/sorting_comparisons_plots.png)
 
 > Усреднено по 7 запускам с отбросом min/max.
 
