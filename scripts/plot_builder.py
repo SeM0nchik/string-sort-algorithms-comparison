@@ -1,8 +1,14 @@
 import math
+from pathlib import Path
+
 import pandas as pd
 import matplotlib.pyplot as plt
 
-df = pd.read_csv('sorting_benchmark.csv')
+RESULTS_DIR = Path(__file__).resolve().parent.parent / 'results'
+PLOTS_DIR = RESULTS_DIR / 'plots'
+PLOTS_DIR.mkdir(parents=True, exist_ok=True)
+
+df = pd.read_csv(RESULTS_DIR / 'sorting_benchmark.csv')
 
 array_types = list(df['ArrayType'].dropna().unique())
 algorithms = list(df['Algorithm'].dropna().unique())
@@ -34,7 +40,7 @@ for idx in range(len(array_types), len(axes_time)):
     axes_time[idx].axis('off')
 
 plt.tight_layout()
-plt.savefig('sorting_time_plots.png', dpi=150, bbox_inches='tight')
+plt.savefig(PLOTS_DIR / 'sorting_time_plots.png', dpi=150, bbox_inches='tight')
 plt.show()
 
 ncols_cmp = 2
@@ -64,5 +70,5 @@ for idx in range(len(array_types), len(axes_cmp)):
     axes_cmp[idx].axis('off')
 
 plt.tight_layout()
-plt.savefig('sorting_comparisons_plots.png', dpi=150, bbox_inches='tight')
+plt.savefig(PLOTS_DIR / 'sorting_comparisons_plots.png', dpi=150, bbox_inches='tight')
 plt.show()
