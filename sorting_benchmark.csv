@@ -1,0 +1,721 @@
+Size,Algorithm,ArrayType,TimeMs,Comparisons
+100,QuickSort,Random,0.0092586,14275
+100,MergeSort,Random,0.0538082,604
+100,StringQuickSort,Random,0.0013248,1620
+100,StringMergeSort,Random,0.0054586,609
+100,MsdRadixSort,Random,0.0160086,360
+100,MsdRadixSortWithQuickSort,Random,0.006,371
+100,QuickSort,Reverse,0.0082918,15285
+100,MergeSort,Reverse,0.0515416,768
+100,StringQuickSort,Reverse,0.0017084,2637
+100,StringMergeSort,Reverse,0.0053166,864
+100,MsdRadixSort,Reverse,0.021925,622
+100,MsdRadixSortWithQuickSort,Reverse,0.0109584,1029
+100,QuickSort,Almost Sorted,0.0093666,13914
+100,MergeSort,Almost Sorted,0.048392,726
+100,StringQuickSort,Almost Sorted,0.0013998,1897
+100,StringMergeSort,Almost Sorted,0.005883,704
+100,MsdRadixSort,Almost Sorted,0.0182168,432
+100,MsdRadixSortWithQuickSort,Almost Sorted,0.0064168,1041
+100,QuickSort,Common Prefix,0.0113418,18807
+100,MergeSort,Common Prefix,0.0688916,4403
+100,StringQuickSort,Common Prefix,0.0018666,3735
+100,StringMergeSort,Common Prefix,0.0082084,4419
+100,MsdRadixSort,Common Prefix,0.0472336,1750
+100,MsdRadixSortWithQuickSort,Common Prefix,0.0429248,1781
+200,QuickSort,Random,0.0213084,27801
+200,MergeSort,Random,0.101992,1489
+200,StringQuickSort,Random,0.0029416,3859
+200,StringMergeSort,Random,0.0116168,1495
+200,MsdRadixSort,Random,0.0336832,776
+200,MsdRadixSortWithQuickSort,Random,0.01495,995
+200,QuickSort,Reverse,0.023192,30541
+200,MergeSort,Reverse,0.109634,1737
+200,StringQuickSort,Reverse,0.0059082,9305
+200,StringMergeSort,Reverse,0.0097584,1916
+200,MsdRadixSort,Reverse,0.0401748,1226
+200,MsdRadixSortWithQuickSort,Reverse,0.0212,2051
+200,QuickSort,Almost Sorted,0.0232584,31016
+200,MergeSort,Almost Sorted,0.0981584,1699
+200,StringQuickSort,Almost Sorted,0.003525,5175
+200,StringMergeSort,Almost Sorted,0.0110832,1672
+200,MsdRadixSort,Almost Sorted,0.0326418,878
+200,MsdRadixSortWithQuickSort,Almost Sorted,0.0154914,1053
+200,QuickSort,Common Prefix,0.0230414,40122
+200,MergeSort,Common Prefix,0.103141,10489
+200,StringQuickSort,Common Prefix,0.003692,7962
+200,StringMergeSort,Common Prefix,0.0161336,10409
+200,MsdRadixSort,Common Prefix,0.090725,3594
+200,MsdRadixSortWithQuickSort,Common Prefix,0.0704998,3821
+300,QuickSort,Random,0.0305998,45883
+300,MergeSort,Random,0.181558,2524
+300,StringQuickSort,Random,0.0048336,6490
+300,StringMergeSort,Random,0.0173666,2514
+300,MsdRadixSort,Random,0.0483,1216
+300,MsdRadixSortWithQuickSort,Random,0.0219248,1831
+300,QuickSort,Reverse,0.0259416,43207
+300,MergeSort,Reverse,0.165142,2747
+300,StringQuickSort,Reverse,0.0114084,20016
+300,StringMergeSort,Reverse,0.0156084,3052
+300,MsdRadixSort,Reverse,0.06375,1836
+300,MsdRadixSortWithQuickSort,Reverse,0.0322084,3009
+300,QuickSort,Almost Sorted,0.0324916,47924
+300,MergeSort,Almost Sorted,0.175292,2817
+300,StringQuickSort,Almost Sorted,0.0061584,8609
+300,StringMergeSort,Almost Sorted,0.0197332,2767
+300,MsdRadixSort,Almost Sorted,0.0641998,1372
+300,MsdRadixSortWithQuickSort,Almost Sorted,0.0244832,1714
+300,QuickSort,Common Prefix,0.037,62718
+300,MergeSort,Common Prefix,0.225009,17152
+300,StringQuickSort,Common Prefix,0.0063418,12473
+300,StringMergeSort,Common Prefix,0.025325,17207
+300,MsdRadixSort,Common Prefix,0.141,5414
+300,MsdRadixSortWithQuickSort,Common Prefix,0.102967,6066
+400,QuickSort,Random,0.04195,58114
+400,MergeSort,Random,0.249425,3640
+400,StringQuickSort,Random,0.0078498,8573
+400,StringMergeSort,Random,0.0264582,3639
+400,MsdRadixSort,Random,0.0897834,1638
+400,MsdRadixSortWithQuickSort,Random,0.0299252,2759
+400,QuickSort,Reverse,0.0354246,63279
+400,MergeSort,Reverse,0.237667,3872
+400,StringQuickSort,Reverse,0.01975,34476
+400,StringMergeSort,Reverse,0.0198166,4243
+400,MsdRadixSort,Reverse,0.0946,2456
+400,MsdRadixSortWithQuickSort,Reverse,0.045175,4119
+400,QuickSort,Almost Sorted,0.0430002,61671
+400,MergeSort,Almost Sorted,0.23445,3996
+400,StringQuickSort,Almost Sorted,0.0111832,17272
+400,StringMergeSort,Almost Sorted,0.0287752,3936
+400,MsdRadixSort,Almost Sorted,0.07375,1866
+400,MsdRadixSortWithQuickSort,Almost Sorted,0.0484834,2504
+400,QuickSort,Common Prefix,0.0504582,84814
+400,MergeSort,Common Prefix,0.316908,24369
+400,StringQuickSort,Common Prefix,0.0085084,17832
+400,StringMergeSort,Common Prefix,0.0358164,24377
+400,MsdRadixSort,Common Prefix,0.197458,7244
+400,MsdRadixSortWithQuickSort,Common Prefix,0.149817,8405
+500,QuickSort,Random,0.0547416,78076
+500,MergeSort,Random,0.34775,4838
+500,StringQuickSort,Random,0.008975,11324
+500,StringMergeSort,Random,0.0330254,4815
+500,MsdRadixSort,Random,0.0760002,2052
+500,MsdRadixSortWithQuickSort,Random,0.034442,3803
+500,QuickSort,Reverse,0.0379084,64456
+500,MergeSort,Reverse,0.291583,4956
+500,StringQuickSort,Reverse,0.0178834,27411
+500,StringMergeSort,Reverse,0.0265416,5067
+500,MsdRadixSort,Reverse,0.109658,3068
+500,MsdRadixSortWithQuickSort,Reverse,0.0873418,5212
+500,QuickSort,Almost Sorted,0.0818832,75364
+500,MergeSort,Almost Sorted,0.3226,5254
+500,StringQuickSort,Almost Sorted,0.0114832,18064
+500,StringMergeSort,Almost Sorted,0.0290666,5259
+500,MsdRadixSort,Almost Sorted,0.0932664,2356
+500,MsdRadixSortWithQuickSort,Almost Sorted,0.0400084,3905
+500,QuickSort,Common Prefix,0.0698834,115424
+500,MergeSort,Common Prefix,0.327908,31855
+500,StringQuickSort,Common Prefix,0.0112668,22612
+500,StringMergeSort,Common Prefix,0.0494418,31891
+500,MsdRadixSort,Common Prefix,0.26395,9104
+500,MsdRadixSortWithQuickSort,Common Prefix,0.205825,10790
+600,QuickSort,Random,0.0710166,92051
+600,MergeSort,Random,0.448967,6101
+600,StringQuickSort,Random,0.0111664,13619
+600,StringMergeSort,Random,0.039717,6088
+600,MsdRadixSort,Random,0.100942,2474
+600,MsdRadixSortWithQuickSort,Random,0.0447916,4970
+600,QuickSort,Reverse,0.0504916,83623
+600,MergeSort,Reverse,0.383116,5863
+600,StringQuickSort,Reverse,0.0178832,29202
+600,StringMergeSort,Reverse,0.03285,6473
+600,MsdRadixSort,Reverse,0.166317,3668
+600,MsdRadixSortWithQuickSort,Reverse,0.099008,6211
+600,QuickSort,Almost Sorted,0.0782584,91199
+600,MergeSort,Almost Sorted,0.408075,6627
+600,StringQuickSort,Almost Sorted,0.0128086,18048
+600,StringMergeSort,Almost Sorted,0.0442416,6536
+600,MsdRadixSort,Almost Sorted,0.120267,2846
+600,MsdRadixSortWithQuickSort,Almost Sorted,0.0568084,4065
+600,QuickSort,Common Prefix,0.0830336,139711
+600,MergeSort,Common Prefix,0.426042,39592
+600,StringQuickSort,Common Prefix,0.0135916,28066
+600,StringMergeSort,Common Prefix,0.0596334,39710
+600,MsdRadixSort,Common Prefix,0.308459,10916
+600,MsdRadixSortWithQuickSort,Common Prefix,0.274842,13424
+700,QuickSort,Random,0.0748,105570
+700,MergeSort,Random,0.505775,7409
+700,StringQuickSort,Random,0.0147666,16347
+700,StringMergeSort,Random,0.0511082,7427
+700,MsdRadixSort,Random,0.144333,2924
+700,MsdRadixSortWithQuickSort,Random,0.0597084,6066
+700,QuickSort,Reverse,0.0684168,103996
+700,MergeSort,Reverse,0.480292,6939
+700,StringQuickSort,Reverse,0.0264166,42631
+700,StringMergeSort,Reverse,0.0415248,7744
+700,MsdRadixSort,Reverse,0.173958,4290
+700,MsdRadixSortWithQuickSort,Reverse,0.114942,7133
+700,QuickSort,Almost Sorted,0.0848666,106066
+700,MergeSort,Almost Sorted,0.489183,7988
+700,StringQuickSort,Almost Sorted,0.0163082,20862
+700,StringMergeSort,Almost Sorted,0.04735,7926
+700,MsdRadixSort,Almost Sorted,0.149408,3340
+700,MsdRadixSortWithQuickSort,Almost Sorted,0.0746084,4913
+700,QuickSort,Common Prefix,0.129992,171937
+700,MergeSort,Common Prefix,0.491,47641
+700,StringQuickSort,Common Prefix,0.0172502,33704
+700,StringMergeSort,Common Prefix,0.0698748,47831
+700,MsdRadixSort,Common Prefix,0.322233,12786
+700,MsdRadixSortWithQuickSort,Common Prefix,0.265541,15961
+800,QuickSort,Random,0.0978168,120492
+800,MergeSort,Random,0.590425,8791
+800,StringQuickSort,Random,0.0199166,19866
+800,StringMergeSort,Random,0.0574668,8787
+800,MsdRadixSort,Random,0.145342,3402
+800,MsdRadixSortWithQuickSort,Random,0.0700582,7304
+800,QuickSort,Reverse,0.0792084,124682
+800,MergeSort,Reverse,0.545041,8131
+800,StringQuickSort,Reverse,0.0443832,68584
+800,StringMergeSort,Reverse,0.0495334,8894
+800,MsdRadixSort,Reverse,0.207558,4904
+800,MsdRadixSortWithQuickSort,Reverse,0.113242,8256
+800,QuickSort,Almost Sorted,0.096225,120449
+800,MergeSort,Almost Sorted,0.631925,9367
+800,StringQuickSort,Almost Sorted,0.017825,22955
+800,StringMergeSort,Almost Sorted,0.0539334,9273
+800,MsdRadixSort,Almost Sorted,0.166683,3808
+800,MsdRadixSortWithQuickSort,Almost Sorted,0.0778752,5926
+800,QuickSort,Common Prefix,0.128042,191736
+800,MergeSort,Common Prefix,0.675592,55487
+800,StringQuickSort,Common Prefix,0.0190582,35927
+800,StringMergeSort,Common Prefix,0.0862166,55759
+800,MsdRadixSort,Common Prefix,0.38785,14582
+800,MsdRadixSortWithQuickSort,Common Prefix,0.313333,18563
+900,QuickSort,Random,0.1105,139496
+900,MergeSort,Random,0.697092,10147
+900,StringQuickSort,Random,0.0291584,23410
+900,StringMergeSort,Random,0.0622254,10164
+900,MsdRadixSort,Random,0.156142,3850
+900,MsdRadixSortWithQuickSort,Random,0.06445,8572
+900,QuickSort,Reverse,0.0810916,123911
+900,MergeSort,Reverse,0.621058,9414
+900,StringQuickSort,Reverse,0.0334584,54111
+900,StringMergeSort,Reverse,0.0501502,10048
+900,MsdRadixSort,Reverse,0.204942,5520
+900,MsdRadixSortWithQuickSort,Reverse,0.129125,9342
+900,QuickSort,Almost Sorted,0.110983,140063
+900,MergeSort,Almost Sorted,0.660667,10773
+900,StringQuickSort,Almost Sorted,0.021875,26128
+900,StringMergeSort,Almost Sorted,0.0651918,10711
+900,MsdRadixSort,Almost Sorted,0.183642,4294
+900,MsdRadixSortWithQuickSort,Almost Sorted,0.0936002,7362
+900,QuickSort,Common Prefix,0.137975,208983
+900,MergeSort,Common Prefix,0.725442,64000
+900,StringQuickSort,Common Prefix,0.0248254,43703
+900,StringMergeSort,Common Prefix,0.101525,64131
+900,MsdRadixSort,Common Prefix,0.466592,16478
+900,MsdRadixSortWithQuickSort,Common Prefix,0.373209,21337
+1000,QuickSort,Random,0.128442,152140
+1000,MergeSort,Random,0.729717,11556
+1000,StringQuickSort,Random,0.0222916,24638
+1000,StringMergeSort,Random,0.0704166,11515
+1000,MsdRadixSort,Random,0.192183,4310
+1000,MsdRadixSortWithQuickSort,Random,0.081075,9914
+1000,QuickSort,Reverse,0.0814416,127119
+1000,MergeSort,Reverse,0.680867,10666
+1000,StringQuickSort,Reverse,0.0321502,50178
+1000,StringMergeSort,Reverse,0.0549582,10891
+1000,MsdRadixSort,Reverse,0.246675,6130
+1000,MsdRadixSortWithQuickSort,Reverse,0.146241,10225
+1000,QuickSort,Almost Sorted,0.122283,151774
+1000,MergeSort,Almost Sorted,0.741892,12169
+1000,StringQuickSort,Almost Sorted,0.0281084,30311
+1000,StringMergeSort,Almost Sorted,0.0736416,12144
+1000,MsdRadixSort,Almost Sorted,0.2061,4776
+1000,MsdRadixSortWithQuickSort,Almost Sorted,0.106959,7709
+1000,QuickSort,Common Prefix,0.181858,246631
+1000,MergeSort,Common Prefix,0.734167,72523
+1000,StringQuickSort,Common Prefix,0.0264832,47373
+1000,StringMergeSort,Common Prefix,0.111008,72281
+1000,MsdRadixSort,Common Prefix,0.531733,18334
+1000,MsdRadixSortWithQuickSort,Common Prefix,0.531092,24168
+1100,QuickSort,Random,0.136083,170531
+1100,MergeSort,Random,0.845333,13013
+1100,StringQuickSort,Random,0.0288668,29478
+1100,StringMergeSort,Random,0.10775,13027
+1100,MsdRadixSort,Random,0.205375,4772
+1100,MsdRadixSortWithQuickSort,Random,0.0942416,11392
+1100,QuickSort,Reverse,0.0934248,143144
+1100,MergeSort,Reverse,0.801258,11870
+1100,StringQuickSort,Reverse,0.037475,65471
+1100,StringMergeSort,Reverse,0.0605666,12574
+1100,MsdRadixSort,Reverse,0.2724,6746
+1100,MsdRadixSortWithQuickSort,Reverse,0.158917,11257
+1100,QuickSort,Almost Sorted,0.141433,167477
+1100,MergeSort,Almost Sorted,0.818958,13730
+1100,StringQuickSort,Almost Sorted,0.0276,33918
+1100,StringMergeSort,Almost Sorted,0.0781164,13647
+1100,MsdRadixSort,Almost Sorted,0.2222,5266
+1100,MsdRadixSortWithQuickSort,Almost Sorted,0.117725,8710
+1100,QuickSort,Common Prefix,0.199367,272996
+1100,MergeSort,Common Prefix,0.928025,81210
+1100,StringQuickSort,Common Prefix,0.0277084,50597
+1100,StringMergeSort,Common Prefix,0.123608,81581
+1100,MsdRadixSort,Common Prefix,0.563742,20188
+1100,MsdRadixSortWithQuickSort,Common Prefix,0.471833,26882
+1200,QuickSort,Random,0.158375,185584
+1200,MergeSort,Random,0.963083,14524
+1200,StringQuickSort,Random,0.0268332,31114
+1200,StringMergeSort,Random,0.0846998,14501
+1200,MsdRadixSort,Random,0.212342,5252
+1200,MsdRadixSortWithQuickSort,Random,0.0973836,12985
+1200,QuickSort,Reverse,0.0983164,165177
+1200,MergeSort,Reverse,0.928783,12663
+1200,StringQuickSort,Reverse,0.0626916,98493
+1200,StringMergeSort,Reverse,0.0731496,13866
+1200,MsdRadixSort,Reverse,0.295,7358
+1200,MsdRadixSortWithQuickSort,Reverse,0.180742,12276
+1200,QuickSort,Almost Sorted,0.1864,184352
+1200,MergeSort,Almost Sorted,0.90115,15341
+1200,StringQuickSort,Almost Sorted,0.0312168,34697
+1200,StringMergeSort,Almost Sorted,0.0898666,15186
+1200,MsdRadixSort,Almost Sorted,0.257325,5776
+1200,MsdRadixSortWithQuickSort,Almost Sorted,0.117967,10030
+1200,QuickSort,Common Prefix,0.185109,291281
+1200,MergeSort,Common Prefix,1.01369,90014
+1200,StringQuickSort,Common Prefix,0.03365,56193
+1200,StringMergeSort,Common Prefix,0.144208,90032
+1200,MsdRadixSort,Common Prefix,0.654034,22024
+1200,MsdRadixSortWithQuickSort,Common Prefix,0.5112,29749
+1300,QuickSort,Random,0.175025,200485
+1300,MergeSort,Random,1.11614,16035
+1300,StringQuickSort,Random,0.0278,35946
+1300,StringMergeSort,Random,0.0995582,16016
+1300,MsdRadixSort,Random,0.253742,5732
+1300,MsdRadixSortWithQuickSort,Random,0.126425,14439
+1300,QuickSort,Reverse,0.111291,189998
+1300,MergeSort,Reverse,1.04426,13495
+1300,StringQuickSort,Reverse,0.0483418,80708
+1300,StringMergeSort,Reverse,0.0802166,14962
+1300,MsdRadixSort,Reverse,0.305608,7982
+1300,MsdRadixSortWithQuickSort,Reverse,0.1808,13272
+1300,QuickSort,Almost Sorted,0.165817,203501
+1300,MergeSort,Almost Sorted,1.00805,16940
+1300,StringQuickSort,Almost Sorted,0.0452998,37086
+1300,StringMergeSort,Almost Sorted,0.102508,16791
+1300,MsdRadixSort,Almost Sorted,0.298608,6278
+1300,MsdRadixSortWithQuickSort,Almost Sorted,0.127658,10753
+1300,QuickSort,Common Prefix,0.202884,309250
+1300,MergeSort,Common Prefix,1.05017,98843
+1300,StringQuickSort,Common Prefix,0.0417832,60593
+1300,StringMergeSort,Common Prefix,0.159183,98815
+1300,MsdRadixSort,Common Prefix,0.717317,23952
+1300,MsdRadixSortWithQuickSort,Common Prefix,0.606592,32512
+1400,QuickSort,Random,0.174725,218948
+1400,MergeSort,Random,1.13075,17529
+1400,StringQuickSort,Random,0.0319586,36421
+1400,StringMergeSort,Random,0.11645,17573
+1400,MsdRadixSort,Random,0.271333,6210
+1400,MsdRadixSortWithQuickSort,Random,0.143275,16055
+1400,QuickSort,Reverse,0.121,213404
+1400,MergeSort,Reverse,1.04403,14670
+1400,StringQuickSort,Reverse,0.0429748,72290
+1400,StringMergeSort,Reverse,0.0741248,16303
+1400,MsdRadixSort,Reverse,0.35725,8586
+1400,MsdRadixSortWithQuickSort,Reverse,0.2124,14202
+1400,QuickSort,Almost Sorted,0.16225,213857
+1400,MergeSort,Almost Sorted,1.01796,18497
+1400,StringQuickSort,Almost Sorted,0.040625,42935
+1400,StringMergeSort,Almost Sorted,0.102442,18341
+1400,MsdRadixSort,Almost Sorted,0.280108,6798
+1400,MsdRadixSortWithQuickSort,Almost Sorted,0.15485,11775
+1400,QuickSort,Common Prefix,0.256375,361331
+1400,MergeSort,Common Prefix,1.18564,107664
+1400,StringQuickSort,Common Prefix,0.0487,66895
+1400,StringMergeSort,Common Prefix,0.174834,107324
+1400,MsdRadixSort,Common Prefix,0.823133,25768
+1400,MsdRadixSortWithQuickSort,Common Prefix,0.626417,35585
+1500,QuickSort,Random,0.182992,235725
+1500,MergeSort,Random,1.21892,19107
+1500,StringQuickSort,Random,0.0391418,40964
+1500,StringMergeSort,Random,0.123092,19096
+1500,MsdRadixSort,Random,0.346,6728
+1500,MsdRadixSortWithQuickSort,Random,0.125375,17494
+1500,QuickSort,Reverse,0.147192,233777
+1500,MergeSort,Reverse,1.18753,15896
+1500,StringQuickSort,Reverse,0.0545668,93883
+1500,StringMergeSort,Reverse,0.086425,17490
+1500,MsdRadixSort,Reverse,0.3746,9218
+1500,MsdRadixSortWithQuickSort,Reverse,0.231392,15274
+1500,QuickSort,Almost Sorted,0.186892,229966
+1500,MergeSort,Almost Sorted,1.23133,20098
+1500,StringQuickSort,Almost Sorted,0.0378918,44036
+1500,StringMergeSort,Almost Sorted,0.118208,19963
+1500,MsdRadixSort,Almost Sorted,0.312333,7300
+1500,MsdRadixSortWithQuickSort,Almost Sorted,0.164942,12887
+1500,QuickSort,Common Prefix,0.266442,376917
+1500,MergeSort,Common Prefix,1.30144,116834
+1500,StringQuickSort,Common Prefix,0.0474248,73139
+1500,StringMergeSort,Common Prefix,0.181892,116833
+1500,MsdRadixSort,Common Prefix,0.81305,27634
+1500,MsdRadixSortWithQuickSort,Common Prefix,0.661792,38438
+1600,QuickSort,Random,0.229867,250048
+1600,MergeSort,Random,1.33503,20694
+1600,StringQuickSort,Random,0.034725,42071
+1600,StringMergeSort,Random,0.149492,20708
+1600,MsdRadixSort,Random,0.283217,7222
+1600,MsdRadixSortWithQuickSort,Random,0.133267,19065
+1600,QuickSort,Reverse,0.144559,246348
+1600,MergeSort,Reverse,1.17962,17429
+1600,StringQuickSort,Reverse,0.0794418,130328
+1600,StringMergeSort,Reverse,0.0968332,18982
+1600,MsdRadixSort,Reverse,0.396992,9830
+1600,MsdRadixSortWithQuickSort,Reverse,0.242358,16435
+1600,QuickSort,Almost Sorted,0.242775,248246
+1600,MergeSort,Almost Sorted,1.24198,21679
+1600,StringQuickSort,Almost Sorted,0.0405084,47338
+1600,StringMergeSort,Almost Sorted,0.123925,21499
+1600,MsdRadixSort,Almost Sorted,0.329166,7800
+1600,MsdRadixSortWithQuickSort,Almost Sorted,0.175492,14484
+1600,QuickSort,Common Prefix,0.279308,398384
+1600,MergeSort,Common Prefix,1.38179,125780
+1600,StringQuickSort,Common Prefix,0.0567918,75622
+1600,StringMergeSort,Common Prefix,0.2202,125517
+1600,MsdRadixSort,Common Prefix,0.923683,29624
+1600,MsdRadixSortWithQuickSort,Common Prefix,0.671275,41716
+1700,QuickSort,Random,0.209308,259619
+1700,MergeSort,Random,1.39423,22224
+1700,StringQuickSort,Random,0.0508254,47485
+1700,StringMergeSort,Random,0.138575,22267
+1700,MsdRadixSort,Random,0.3489,7702
+1700,MsdRadixSortWithQuickSort,Random,0.149983,20565
+1700,QuickSort,Reverse,0.145025,245221
+1700,MergeSort,Reverse,1.22921,18732
+1700,StringQuickSort,Reverse,0.0677996,106272
+1700,StringMergeSort,Reverse,0.099625,20310
+1700,MsdRadixSort,Reverse,0.436333,10428
+1700,MsdRadixSortWithQuickSort,Reverse,0.250558,17332
+1700,QuickSort,Almost Sorted,0.26215,269457
+1700,MergeSort,Almost Sorted,1.4296,23446
+1700,StringQuickSort,Almost Sorted,0.0485916,53896
+1700,StringMergeSort,Almost Sorted,0.1307,23236
+1700,MsdRadixSort,Almost Sorted,0.365908,8312
+1700,MsdRadixSortWithQuickSort,Almost Sorted,0.194116,15218
+1700,QuickSort,Common Prefix,0.322491,434947
+1700,MergeSort,Common Prefix,1.43607,135142
+1700,StringQuickSort,Common Prefix,0.0634416,94875
+1700,StringMergeSort,Common Prefix,0.223534,135190
+1700,MsdRadixSort,Common Prefix,0.922183,31532
+1700,MsdRadixSortWithQuickSort,Common Prefix,0.730558,44646
+1800,QuickSort,Random,0.238067,286706
+1800,MergeSort,Random,1.45699,23843
+1800,StringQuickSort,Random,0.0450914,51461
+1800,StringMergeSort,Random,0.147425,23880
+1800,MsdRadixSort,Random,0.370125,8184
+1800,MsdRadixSortWithQuickSort,Random,0.1498,22555
+1800,QuickSort,Reverse,0.166258,248316
+1800,MergeSort,Reverse,1.30951,19789
+1800,StringQuickSort,Reverse,0.0599748,97347
+1800,StringMergeSort,Reverse,0.107008,21073
+1800,MsdRadixSort,Reverse,0.438833,11036
+1800,MsdRadixSortWithQuickSort,Reverse,0.284858,18350
+1800,QuickSort,Almost Sorted,0.244675,281597
+1800,MergeSort,Almost Sorted,1.54605,25004
+1800,StringQuickSort,Almost Sorted,0.0444666,51805
+1800,StringMergeSort,Almost Sorted,0.138392,24881
+1800,MsdRadixSort,Almost Sorted,0.390558,8846
+1800,MsdRadixSortWithQuickSort,Almost Sorted,0.190858,16258
+1800,QuickSort,Common Prefix,0.312917,459357
+1800,MergeSort,Common Prefix,1.54254,144506
+1800,StringQuickSort,Common Prefix,0.0616166,88452
+1800,StringMergeSort,Common Prefix,0.232275,144396
+1800,MsdRadixSort,Common Prefix,0.932692,33396
+1800,MsdRadixSortWithQuickSort,Common Prefix,0.759817,47820
+1900,QuickSort,Random,0.252833,298134
+1900,MergeSort,Random,1.58891,25529
+1900,StringQuickSort,Random,0.048925,57727
+1900,StringMergeSort,Random,0.152175,25512
+1900,MsdRadixSort,Random,0.365075,8680
+1900,MsdRadixSortWithQuickSort,Random,0.173117,24089
+1900,QuickSort,Reverse,0.145583,244234
+1900,MergeSort,Reverse,1.52518,21117
+1900,StringQuickSort,Reverse,0.0759,124224
+1900,StringMergeSort,Reverse,0.112275,22186
+1900,MsdRadixSort,Reverse,0.4926,11652
+1900,MsdRadixSortWithQuickSort,Reverse,0.292758,19258
+1900,QuickSort,Almost Sorted,0.268116,294121
+1900,MergeSort,Almost Sorted,1.67972,26708
+1900,StringQuickSort,Almost Sorted,0.0505918,54429
+1900,StringMergeSort,Almost Sorted,0.1579,26582
+1900,MsdRadixSort,Almost Sorted,0.421183,9372
+1900,MsdRadixSortWithQuickSort,Almost Sorted,0.224792,17620
+1900,QuickSort,Common Prefix,0.334517,463944
+1900,MergeSort,Common Prefix,1.67067,153716
+1900,StringQuickSort,Common Prefix,0.0600502,92783
+1900,StringMergeSort,Common Prefix,0.234625,153641
+1900,MsdRadixSort,Common Prefix,1.04898,35240
+1900,MsdRadixSortWithQuickSort,Common Prefix,0.830783,50797
+2000,QuickSort,Random,0.29185,308104
+2000,MergeSort,Random,1.63751,27148
+2000,StringQuickSort,Random,0.0667748,60653
+2000,StringMergeSort,Random,0.193175,27094
+2000,MsdRadixSort,Random,0.418458,9194
+2000,MsdRadixSortWithQuickSort,Random,0.177233,25611
+2000,QuickSort,Reverse,0.16065,251732
+2000,MergeSort,Reverse,1.52215,22346
+2000,StringQuickSort,Reverse,0.0883584,152788
+2000,StringMergeSort,Reverse,0.10845,22826
+2000,MsdRadixSort,Reverse,0.529783,12272
+2000,MsdRadixSortWithQuickSort,Reverse,0.306783,20849
+2000,QuickSort,Almost Sorted,0.277317,313597
+2000,MergeSort,Almost Sorted,1.65718,28372
+2000,StringQuickSort,Almost Sorted,0.0619248,62675
+2000,StringMergeSort,Almost Sorted,0.158233,28269
+2000,MsdRadixSort,Almost Sorted,0.462633,9872
+2000,MsdRadixSortWithQuickSort,Almost Sorted,0.213867,19444
+2000,QuickSort,Common Prefix,0.349133,494206
+2000,MergeSort,Common Prefix,1.77523,162851
+2000,StringQuickSort,Common Prefix,0.0699582,97179
+2000,StringMergeSort,Common Prefix,0.25935,162933
+2000,MsdRadixSort,Common Prefix,1.13213,37236
+2000,MsdRadixSortWithQuickSort,Common Prefix,0.8521,53650
+2100,QuickSort,Random,0.305958,327428
+2100,MergeSort,Random,1.9437,28826
+2100,StringQuickSort,Random,0.049925,60416
+2100,StringMergeSort,Random,0.170959,28816
+2100,MsdRadixSort,Random,0.405617,9694
+2100,MsdRadixSortWithQuickSort,Random,0.192383,27447
+2100,QuickSort,Reverse,0.1688,266997
+2100,MergeSort,Reverse,1.64624,23346
+2100,StringQuickSort,Reverse,0.0771584,129363
+2100,StringMergeSort,Reverse,0.113175,24012
+2100,MsdRadixSort,Reverse,0.56925,12892
+2100,MsdRadixSortWithQuickSort,Reverse,0.3229,21210
+2100,QuickSort,Almost Sorted,0.305958,328232
+2100,MergeSort,Almost Sorted,1.73589,30156
+2100,StringQuickSort,Almost Sorted,0.0574164,63362
+2100,StringMergeSort,Almost Sorted,0.160983,30059
+2100,MsdRadixSort,Almost Sorted,0.436583,10398
+2100,MsdRadixSortWithQuickSort,Almost Sorted,0.237417,19751
+2100,QuickSort,Common Prefix,0.406484,530453
+2100,MergeSort,Common Prefix,1.89643,172531
+2100,StringQuickSort,Common Prefix,0.0873248,102915
+2100,StringMergeSort,Common Prefix,0.287525,172761
+2100,MsdRadixSort,Common Prefix,1.17599,39148
+2100,MsdRadixSortWithQuickSort,Common Prefix,0.936092,56255
+2200,QuickSort,Random,0.3423,341071
+2200,MergeSort,Random,1.77257,30466
+2200,StringQuickSort,Random,0.0635,67709
+2200,StringMergeSort,Random,0.216133,30467
+2200,MsdRadixSort,Random,0.438975,10210
+2200,MsdRadixSortWithQuickSort,Random,0.201625,29191
+2200,QuickSort,Reverse,0.190825,288423
+2200,MergeSort,Reverse,1.67859,24621
+2200,StringQuickSort,Reverse,0.0837832,129931
+2200,StringMergeSort,Reverse,0.1387,26022
+2200,MsdRadixSort,Reverse,0.549583,13500
+2200,MsdRadixSortWithQuickSort,Reverse,0.298875,22166
+2200,QuickSort,Almost Sorted,0.339367,347957
+2200,MergeSort,Almost Sorted,1.83683,31946
+2200,StringQuickSort,Almost Sorted,0.0759334,68869
+2200,StringMergeSort,Almost Sorted,0.171634,31783
+2200,MsdRadixSort,Almost Sorted,0.485758,10944
+2200,MsdRadixSortWithQuickSort,Almost Sorted,0.2685,20934
+2200,QuickSort,Common Prefix,0.399625,563313
+2200,MergeSort,Common Prefix,1.92934,181984
+2200,StringQuickSort,Common Prefix,0.0724334,105893
+2200,StringMergeSort,Common Prefix,0.283259,182314
+2200,MsdRadixSort,Common Prefix,1.28889,41058
+2200,MsdRadixSortWithQuickSort,Common Prefix,1.05287,60308
+2300,QuickSort,Random,0.339566,361489
+2300,MergeSort,Random,2.10327,32188
+2300,StringQuickSort,Random,0.0864,67017
+2300,StringMergeSort,Random,0.193758,32217
+2300,MsdRadixSort,Random,0.475558,10726
+2300,MsdRadixSortWithQuickSort,Random,0.230558,30977
+2300,QuickSort,Reverse,0.187,312515
+2300,MergeSort,Reverse,1.80698,25558
+2300,StringQuickSort,Reverse,0.100109,163863
+2300,StringMergeSort,Reverse,0.130267,27448
+2300,MsdRadixSort,Reverse,0.598008,14118
+2300,MsdRadixSortWithQuickSort,Reverse,0.342108,23062
+2300,QuickSort,Almost Sorted,0.331917,362433
+2300,MergeSort,Almost Sorted,1.89607,33700
+2300,StringQuickSort,Almost Sorted,0.0824836,69970
+2300,StringMergeSort,Almost Sorted,0.183834,33524
+2300,MsdRadixSort,Almost Sorted,0.508025,11496
+2300,MsdRadixSortWithQuickSort,Almost Sorted,0.283175,22065
+2300,QuickSort,Common Prefix,0.427258,585818
+2300,MergeSort,Common Prefix,2.0473,192109
+2300,StringQuickSort,Common Prefix,0.102258,118819
+2300,StringMergeSort,Common Prefix,0.302675,191997
+2300,MsdRadixSort,Common Prefix,1.3329,42976
+2300,MsdRadixSortWithQuickSort,Common Prefix,1.06451,63478
+2400,QuickSort,Random,0.360242,377548
+2400,MergeSort,Random,2.06155,33934
+2400,StringQuickSort,Random,0.079742,71122
+2400,StringMergeSort,Random,0.240333,33901
+2400,MsdRadixSort,Random,0.488858,11234
+2400,MsdRadixSortWithQuickSort,Random,0.25405,32576
+2400,QuickSort,Reverse,0.204391,332673
+2400,MergeSort,Reverse,1.95024,26700
+2400,StringQuickSort,Reverse,0.1099,167209
+2400,StringMergeSort,Reverse,0.138916,29129
+2400,MsdRadixSort,Reverse,0.60985,14734
+2400,MsdRadixSortWithQuickSort,Reverse,0.351375,24146
+2400,QuickSort,Almost Sorted,0.363658,372429
+2400,MergeSort,Almost Sorted,2.14461,35531
+2400,StringQuickSort,Almost Sorted,0.062375,73825
+2400,StringMergeSort,Almost Sorted,0.206984,35191
+2400,MsdRadixSort,Almost Sorted,0.491284,12034
+2400,MsdRadixSortWithQuickSort,Almost Sorted,0.262567,24251
+2400,QuickSort,Common Prefix,0.46485,638124
+2400,MergeSort,Common Prefix,2.16294,202080
+2400,StringQuickSort,Common Prefix,0.105325,126321
+2400,StringMergeSort,Common Prefix,0.331367,202004
+2400,MsdRadixSort,Common Prefix,1.49076,44890
+2400,MsdRadixSortWithQuickSort,Common Prefix,1.15749,66130
+2500,QuickSort,Random,0.379833,393570
+2500,MergeSort,Random,2.28578,35646
+2500,StringQuickSort,Random,0.0957334,72368
+2500,StringMergeSort,Random,0.235667,35620
+2500,MsdRadixSort,Random,0.496075,11762
+2500,MsdRadixSortWithQuickSort,Random,0.235892,34628
+2500,QuickSort,Reverse,0.2287,350847
+2500,MergeSort,Reverse,2.11139,27495
+2500,StringQuickSort,Reverse,0.0943582,159800
+2500,StringMergeSort,Reverse,0.138075,30167
+2500,MsdRadixSort,Reverse,0.647,15342
+2500,MsdRadixSortWithQuickSort,Reverse,0.348966,25111
+2500,QuickSort,Almost Sorted,0.368667,392270
+2500,MergeSort,Almost Sorted,2.30814,37454
+2500,StringQuickSort,Almost Sorted,0.100117,73133
+2500,StringMergeSort,Almost Sorted,0.213758,37158
+2500,MsdRadixSort,Almost Sorted,0.566025,12546
+2500,MsdRadixSortWithQuickSort,Almost Sorted,0.315333,24466
+2500,QuickSort,Common Prefix,0.493425,628998
+2500,MergeSort,Common Prefix,2.41213,211232
+2500,StringQuickSort,Common Prefix,0.0908584,121788
+2500,StringMergeSort,Common Prefix,0.33575,211504
+2500,MsdRadixSort,Common Prefix,1.52361,46784
+2500,MsdRadixSortWithQuickSort,Common Prefix,1.1372,69204
+2600,QuickSort,Random,0.36745,406817
+2600,MergeSort,Random,2.24345,37374
+2600,StringQuickSort,Random,0.11245,78541
+2600,StringMergeSort,Random,0.2396,37323
+2600,MsdRadixSort,Random,0.52505,12306
+2600,MsdRadixSortWithQuickSort,Random,0.251625,36426
+2600,QuickSort,Reverse,0.244275,378304
+2600,MergeSort,Reverse,2.04274,29019
+2600,StringQuickSort,Reverse,0.100283,169377
+2600,StringMergeSort,Reverse,0.147042,31927
+2600,MsdRadixSort,Reverse,0.629183,15952
+2600,MsdRadixSortWithQuickSort,Reverse,0.378983,26138
+2600,QuickSort,Almost Sorted,0.374792,412514
+2600,MergeSort,Almost Sorted,2.17569,39206
+2600,StringQuickSort,Almost Sorted,0.0983248,77338
+2600,StringMergeSort,Almost Sorted,0.220292,38880
+2600,MsdRadixSort,Almost Sorted,0.580025,13086
+2600,MsdRadixSortWithQuickSort,Almost Sorted,0.308708,25640
+2600,QuickSort,Common Prefix,0.47495,660858
+2600,MergeSort,Common Prefix,2.32222,221041
+2600,StringQuickSort,Common Prefix,0.141475,137053
+2600,StringMergeSort,Common Prefix,0.345308,221544
+2600,MsdRadixSort,Common Prefix,1.50569,48838
+2600,MsdRadixSortWithQuickSort,Common Prefix,1.21398,72207
+2700,QuickSort,Random,0.393692,421904
+2700,MergeSort,Random,2.41085,39063
+2700,StringQuickSort,Random,0.1031,82913
+2700,StringMergeSort,Random,0.261825,39068
+2700,MsdRadixSort,Random,0.558475,12816
+2700,MsdRadixSortWithQuickSort,Random,0.243841,38380
+2700,QuickSort,Reverse,0.255959,406319
+2700,MergeSort,Reverse,2.17706,30046
+2700,StringQuickSort,Reverse,0.115925,188292
+2700,StringMergeSort,Reverse,0.162625,33307
+2700,MsdRadixSort,Reverse,0.706883,16562
+2700,MsdRadixSortWithQuickSort,Reverse,0.424592,27109
+2700,QuickSort,Almost Sorted,0.397417,418796
+2700,MergeSort,Almost Sorted,2.27533,40934
+2700,StringQuickSort,Almost Sorted,0.104725,85731
+2700,StringMergeSort,Almost Sorted,0.234575,40538
+2700,MsdRadixSort,Almost Sorted,0.59525,13620
+2700,MsdRadixSortWithQuickSort,Almost Sorted,0.32605,27148
+2700,QuickSort,Common Prefix,0.511792,680128
+2700,MergeSort,Common Prefix,2.43534,231146
+2700,StringQuickSort,Common Prefix,0.11955,132610
+2700,StringMergeSort,Common Prefix,0.378008,231091
+2700,MsdRadixSort,Common Prefix,1.76394,50644
+2700,MsdRadixSortWithQuickSort,Common Prefix,1.42095,75602
+2800,QuickSort,Random,0.404742,434745
+2800,MergeSort,Random,2.46938,40817
+2800,StringQuickSort,Random,0.0886166,83516
+2800,StringMergeSort,Random,0.26915,40851
+2800,MsdRadixSort,Random,0.5911,13372
+2800,MsdRadixSortWithQuickSort,Random,0.278508,40264
+2800,QuickSort,Reverse,0.275517,425297
+2800,MergeSort,Reverse,2.23732,30759
+2800,StringQuickSort,Reverse,0.109017,188506
+2800,StringMergeSort,Reverse,0.159591,34047
+2800,MsdRadixSort,Reverse,0.715858,17172
+2800,MsdRadixSortWithQuickSort,Reverse,0.407067,28050
+2800,QuickSort,Almost Sorted,0.403975,436972
+2800,MergeSort,Almost Sorted,2.45565,42594
+2800,StringQuickSort,Almost Sorted,0.103958,86188
+2800,StringMergeSort,Almost Sorted,0.261491,42227
+2800,MsdRadixSort,Almost Sorted,0.602175,14164
+2800,MsdRadixSortWithQuickSort,Almost Sorted,0.331942,28029
+2800,QuickSort,Common Prefix,0.535492,728075
+2800,MergeSort,Common Prefix,2.55855,240884
+2800,StringQuickSort,Common Prefix,0.155875,141469
+2800,StringMergeSort,Common Prefix,0.38605,241337
+2800,MsdRadixSort,Common Prefix,1.62571,52622
+2800,MsdRadixSortWithQuickSort,Common Prefix,1.29331,79467
+2900,QuickSort,Random,0.4297,466391
+2900,MergeSort,Random,2.55638,42633
+2900,StringQuickSort,Random,0.126833,92043
+2900,StringMergeSort,Random,0.250083,42603
+2900,MsdRadixSort,Random,0.599691,13914
+2900,MsdRadixSortWithQuickSort,Random,0.261133,41637
+2900,QuickSort,Reverse,0.293367,455748
+2900,MergeSort,Reverse,2.34042,32103
+2900,StringQuickSort,Reverse,0.117258,194154
+2900,StringMergeSort,Reverse,0.168458,35352
+2900,MsdRadixSort,Reverse,0.780075,17784
+2900,MsdRadixSortWithQuickSort,Reverse,0.439917,29003
+2900,QuickSort,Almost Sorted,0.448342,463726
+2900,MergeSort,Almost Sorted,2.68611,44568
+2900,StringQuickSort,Almost Sorted,0.132208,94467
+2900,StringMergeSort,Almost Sorted,0.242909,44127
+2900,MsdRadixSort,Almost Sorted,0.609867,14694
+2900,MsdRadixSortWithQuickSort,Almost Sorted,0.351342,29398
+2900,QuickSort,Common Prefix,0.544416,789266
+2900,MergeSort,Common Prefix,2.572,251236
+2900,StringQuickSort,Common Prefix,0.143375,143985
+2900,StringMergeSort,Common Prefix,0.426741,251334
+2900,MsdRadixSort,Common Prefix,1.67192,54582
+2900,MsdRadixSortWithQuickSort,Common Prefix,1.38829,82949
+3000,QuickSort,Random,0.418609,473743
+3000,MergeSort,Random,2.69045,44399
+3000,StringQuickSort,Random,0.09045,88577
+3000,StringMergeSort,Random,0.2887,44399
+3000,MsdRadixSort,Random,0.625916,14466
+3000,MsdRadixSortWithQuickSort,Random,0.282883,43542
+3000,QuickSort,Reverse,0.309433,472328
+3000,MergeSort,Reverse,2.35805,33247
+3000,StringQuickSort,Reverse,0.127,200859
+3000,StringMergeSort,Reverse,0.184283,36374
+3000,MsdRadixSort,Reverse,0.776792,18402
+3000,MsdRadixSortWithQuickSort,Reverse,0.469342,29965
+3000,QuickSort,Almost Sorted,0.4592,478547
+3000,MergeSort,Almost Sorted,2.69541,46508
+3000,StringQuickSort,Almost Sorted,0.0938666,93528
+3000,StringMergeSort,Almost Sorted,0.284017,46193
+3000,MsdRadixSort,Almost Sorted,0.666917,15226
+3000,MsdRadixSortWithQuickSort,Almost Sorted,0.373292,30860
+3000,QuickSort,Common Prefix,0.579217,767362
+3000,MergeSort,Common Prefix,2.80319,260532
+3000,StringQuickSort,Common Prefix,0.141425,152692
+3000,StringMergeSort,Common Prefix,0.418575,260738
+3000,MsdRadixSort,Common Prefix,1.70845,56436
+3000,MsdRadixSortWithQuickSort,Common Prefix,1.29897,84962
